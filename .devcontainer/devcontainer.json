@@ -1,5 +1,5 @@
 {
-  "name": "OmniMove Super-App (Zero-Download)",
+  "name": "OmniMove Super-App",
   "image": "mcr.microsoft.com/devcontainers/java:21",
   "features": {
     "ghcr.io/devcontainers/features/java:1": {
@@ -7,10 +7,10 @@
       "installMaven": "true",
       "installGradle": "false"
     },
-    "ghcr.io/devcontainers/features/node:2": {
+    "ghcr.io/devcontainers/features/node:1": {
       "version": "20"
     },
-    "ghcr.io/devcontainers/features/docker-in-docker:4": {}
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
   },
   "customizations": {
     "vscode": {
@@ -21,4 +21,5 @@
     }
   },
   "forwardPorts": [8080, 8081, 8082, 8083, 8090, 16686, 5173]
+}
 }
